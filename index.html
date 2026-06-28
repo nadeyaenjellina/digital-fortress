@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Digital Fortress - Information Security Awareness
+</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<header>
+
+<nav>
+
+<h1>🔐 Digital Fortress</h1>
+
+
+<ul>
+
+<li><a href="#home">Beranda</a></li>
+<li><a href="#artikel">Artikel</a></li>
+<li><a href="#tips">Tips</a></li>
+<li><a href="#phishing">Phishing</a></li>
+<li><a href="#quiz">Kuis</a></li>
+
+</ul>
+
+
+</nav>
+
+</header>
+
+
+
+
+
+<section class="hero" id="home">
+
+
+<div class="hero-content">
+
+
+<h2>
+Benteng Digital Untuk Melindungi Informasi
+</h2>
+
+
+<p>
+Website edukasi keamanan informasi yang membantu pengguna
+memahami ancaman cyber dan cara melindungi data pribadi.
+</p>
+
+
+<button onclick="scrollArtikel()">
+Mulai Belajar
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- ARTIKEL -->
+
+<section id="artikel" class="section">
+
+
+<h2>📚 Artikel Keamanan Informasi</h2>
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h3>🔑 Keamanan Password</h3>
+
+<p>
+Gunakan password yang kuat dengan kombinasi huruf,
+angka, dan simbol. Jangan gunakan password yang sama
+untuk semua akun.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>🦠 Mengenal Malware</h3>
+
+<p>
+Malware adalah program berbahaya yang dapat mencuri data
+dan mengganggu sistem perangkat.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>🌐 Keamanan Internet</h3>
+
+<p>
+Berhati-hati saat membuka website, file, dan link yang
+tidak dikenal.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>📱 Data Pribadi</h3>
+
+<p>
+Informasi pribadi seperti password dan kode keamanan
+harus dijaga agar tidak disalahgunakan.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- TIPS -->
+
+
+<section id="tips" class="section">
+
+
+<h2>🛡️ Tips Melindungi Data</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+<h3>1. Password Kuat</h3>
+<p>
+Gunakan password berbeda untuk setiap akun.
+</p>
+</div>
+
+
+
+<div class="card">
+<h3>2. Aktifkan 2FA</h3>
+<p>
+Tambahkan verifikasi dua langkah agar akun lebih aman.
+</p>
+</div>
+
+
+
+<div class="card">
+<h3>3. Cek Link</h3>
+<p>
+Jangan membuka link yang terlihat mencurigakan.
+</p>
+</div>
+
+
+
+<div class="card">
+<h3>4. Update Aplikasi</h3>
+<p>
+Pembaruan membantu menutup celah keamanan.
+</p>
+</div>
+
+
+
+<div class="card">
+<h3>5. Backup Data</h3>
+<p>
+Simpan cadangan data penting.
+</p>
+</div>
+
+
+
+<div class="card">
+<h3>6. Hindari WiFi Umum</h3>
+<p>
+Jangan melakukan transaksi penting di jaringan tidak aman.
+</p>
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- PHISHING -->
+
+
+<section id="phishing" class="section">
+
+
+<h2>🎣 Simulasi Phishing</h2>
+
+
+<div class="phishing-box">
+
+
+<p>
+<b>Pesan:</b><br>
+"Anda memenangkan hadiah. Klik link dan masukkan data akun."
+</p>
+
+
+<button onclick="cekPhishing(true)">
+Phishing
+</button>
+
+
+<button onclick="cekPhishing(false)">
+Aman
+</button>
+
+
+
+<p id="hasilPhishing"></p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- QUIZ -->
+
+
+<section id="quiz" class="section">
+
+
+<h2>🧠 Kuis Keamanan Informasi</h2>
+
+
+<div class="quiz">
+
+
+<p>
+Apa yang harus dilakukan ketika menerima link mencurigakan?
+</p>
+
+
+<button onclick="jawaban(true)">
+Periksa dulu
+</button>
+
+
+<button onclick="jawaban(false)">
+Langsung klik
+</button>
+
+
+
+
+
+<p>
+
+Password yang aman adalah?
+
+</p>
+
+
+<button onclick="jawaban(true)">
+Password unik
+</button>
+
+
+<button onclick="jawaban(false)">
+Tanggal lahir
+</button>
+
+
+
+
+
+<p id="hasilQuiz"></p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Digital Fortress | Information Security Awareness
+</p>
+
+</footer>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
